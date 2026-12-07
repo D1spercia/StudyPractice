@@ -68,20 +68,32 @@ public class AssetCheckService {
             }
         }
 
-        int assetId = 1;
+        int assetId = 0;
 
         for (ThreeDAsset asset : db.getAssets()) {
-            if (asset.getAssetId() >= assetId) {
-                assetId = asset.getAssetId() + 1;
+            if (asset.getOrderId() == orderId
+                    && asset.getAssetName().equals(assetName)
+                    && asset.getDirectoryPath().equals(folder.toString())) {
+                assetId = asset.getAssetId();
             }
         }
 
-        db.getAssets().add(new ThreeDAsset(
-                assetId,
-                orderId,
-                assetName,
-                folder.toString()
-        ));
+        if (assetId == 0) {
+            assetId = 1;
+
+            for (ThreeDAsset asset : db.getAssets()) {
+                if (asset.getAssetId() >= assetId) {
+                    assetId = asset.getAssetId() + 1;
+                }
+            }
+
+            db.getAssets().add(new ThreeDAsset(
+                    assetId,
+                    orderId,
+                    assetName,
+                    folder.toString()
+            ));
+        }
 
         int checkId = 1;
 

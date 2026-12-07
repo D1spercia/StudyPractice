@@ -13,6 +13,14 @@ public class PriceItem {
     @SerializedName("base_price")
     private double basePrice;
 
+    public PriceItem(int priceId, String assetType,
+                     String complexity, double basePrice) {
+        this.priceId = priceId;
+        this.assetType = assetType;
+        this.complexity = complexity;
+        this.basePrice = basePrice;
+    }
+
     public int getPriceId() {
         return priceId;
     }

@@ -11,6 +11,12 @@ public class OrderStage {
     @SerializedName("stage_description")
     private String stageDescription;
 
+    public OrderStage(int stageId, String stageName, String stageDescription) {
+        this.stageId = stageId;
+        this.stageName = stageName;
+        this.stageDescription = stageDescription;
+    }
+
     public int getStageId() {
         return stageId;
     }

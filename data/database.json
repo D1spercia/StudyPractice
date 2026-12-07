@@ -101,18 +101,6 @@
       "order_id": 1,
       "asset_name": "old_mossed_lamp",
       "directory_path": "C:\\vuz\\StudyPractice\\TestFolder"
-    },
-    {
-      "asset_id": 2,
-      "order_id": 1,
-      "asset_name": "old_mossed_lamp",
-      "directory_path": "C:\\vuz\\StudyPractice\\TestFolder"
-    },
-    {
-      "asset_id": 3,
-      "order_id": 1,
-      "asset_name": "old_mossed_lamp",
-      "directory_path": "C:\\vuz\\StudyPractice\\TestFolder"
     }
   ],
   "CHECK": [
@@ -124,13 +112,13 @@
     },
     {
       "check_id": 2,
-      "asset_id": 2,
+      "asset_id": 1,
       "check_date": "2026-11-09T11:02:12",
       "overall_status": "Успешно"
     },
     {
       "check_id": 3,
-      "asset_id": 3,
+      "asset_id": 1,
       "check_date": "2026-11-10T13:04:39",
       "overall_status": "Успешно"
     }
@@ -221,42 +209,42 @@
       "size_bytes": 104
     },
     {
-      "file_id": 0,
+      "file_id": 13,
       "check_id": 3,
       "file_name": "moss_rocks_lamp_Albedo.tga",
       "extension": ".tga",
       "size_bytes": 16777260
     },
     {
-      "file_id": 0,
+      "file_id": 14,
       "check_id": 3,
       "file_name": "moss_rocks_lamp_AO.tga",
       "extension": ".tga",
       "size_bytes": 12582956
     },
     {
-      "file_id": 0,
+      "file_id": 15,
       "check_id": 3,
       "file_name": "moss_rocks_lamp_Metallic.tga",
       "extension": ".tga",
       "size_bytes": 16777260
     },
     {
-      "file_id": 0,
+      "file_id": 16,
       "check_id": 3,
       "file_name": "moss_rocks_lamp_Normal.tga",
       "extension": ".tga",
       "size_bytes": 12582956
     },
     {
-      "file_id": 0,
+      "file_id": 17,
       "check_id": 3,
       "file_name": "old_mossed_lamp_render.blend",
       "extension": ".blend",
       "size_bytes": 1953039
     },
     {
-      "file_id": 0,
+      "file_id": 18,
       "check_id": 3,
       "file_name": "Документация.txt",
       "extension": ".txt",

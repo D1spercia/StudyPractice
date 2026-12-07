@@ -29,6 +29,11 @@ public class Main {
                 java.nio.charset.StandardCharsets.UTF_8
         ));
 
+        if (args.length == 0) {
+            System.out.println("Укажите путь к файлу базы данных (database.json) первым аргументом запуска.");
+            return;
+        }
+
         Path databasePath = Path.of(args[0]);
 
         try {

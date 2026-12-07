@@ -1,0 +1,7 @@
+.idea/
+*.iml
+.gradle/
+build/
+out/
+# база SQLite создаётся скриптом database/import_json.py
+database/*.db

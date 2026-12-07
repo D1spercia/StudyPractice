@@ -6,6 +6,7 @@ import org.example.model.Order;
 import org.example.model.OrderStage;
 
 import java.io.IOException;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 public class OrderTrackingService {
@@ -32,6 +33,13 @@ public class OrderTrackingService {
             throw new IllegalArgumentException("Заказ не найден.");
         }
 
+        for (OrderStage stage : db.getOrderStages()) {
+            if (stage.getStageId() == selectedOrder.getStageId()
+                    && stage.getStageName().equals("Завершён")) {
+                throw new IllegalArgumentException("Заказ уже завершён, изменить этап нельзя.");
+            }
+        }
+
         OrderStage selectedStage = null;
 
         for (OrderStage stage : db.getOrderStages()) {
@@ -49,8 +57,8 @@ public class OrderTrackingService {
 
         if (selectedStage.getStageName().equals("Завершён")) {
             selectedOrder.setStatus("Завершён");
-        } else if (LocalDateTime.now().isAfter(
-                LocalDateTime.parse(selectedOrder.getDeadline()))) {
+        } else if (LocalDate.now().isAfter(
+                LocalDateTime.parse(selectedOrder.getDeadline()).toLocalDate())) {
             selectedOrder.setStatus("Просрочен");
         } else {
             selectedOrder.setStatus("В работе");
